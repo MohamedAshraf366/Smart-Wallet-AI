@@ -1,0 +1,1 @@
+ALTER TABLE public.notification_preferences ADD COLUMN IF NOT EXISTS ocr_confidence_threshold integer NOT NULL DEFAULT 70;
